@@ -64,7 +64,6 @@ async function loadPortfolio() {
   $("#eyebrow").textContent = profile.eyebrow ?? "";
   $("#hero-title").textContent = profile.title ?? "";
   $("#hero-description").textContent = profile.description ?? "";
-  $("#location").textContent = profile.location ?? "";
   $("#hero-github").href = profile.github ?? "#";
   $("#contact-email").href = profile.email
     ? `mailto:${profile.email}`
