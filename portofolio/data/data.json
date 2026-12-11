@@ -1,8 +1,8 @@
 {
   "profile": {
     "name": "Delfin",
-    "title": "Programmer & Systems Engineer",
-    "description": "Interested in low-level programming, compiler design, and software engineering.",
+    "title": "Programmer and systems engineer",
+    "description": "I build software with C, JavaScript, and systems programming tools. My work includes programming languages, roleplay servers, and command-line tools.",
     "location": "Indonesia",
     "email": "contact@delfin.my.id",
     "github": "https://github.com/DelfinIbnKadafi"
@@ -23,14 +23,14 @@
     {
       "name": "LinkedIn",
       "url": "https://www.linkedin.com/in/delfin-ibnu-kadafi",
-      "icon": "https://images.seeklogo.com/logo-png/37/1/linkedin-icon-logo-png_seeklogo-379483.png",
+      "icon": "../logo/linkedin.svg",
       "description": "Professional profile"
     }
   ],
   "projects": [
     {
       "name": "El Language",
-      "description": "A high-level programming language with readable syntax, built from scratch in C.",
+      "description": "A readable programming language implemented from scratch in C.",
       "language": "C",
       "category": "Programming Language",
       "image": "https://ondemand.bannerbear.com/signedurl/9K5qxXae32jEAGRDkj/image.jpg?modifications=W3sibmFtZSI6InJlcG8iLCJ0ZXh0IjoiRGVsZmluSWJuS2FkYWZpIC8gKkVsLUxhbmd1YWdlKiJ9LHsibmFtZSI6ImRlc2MiLCJ0ZXh0IjoiSGlnaCBMZXZlbCBQcm9ncmFtbWluZyBMYW5ndWFnZSBVc2luZyBWaXJ0dWFsIE1hY2hpbmUifSx7Im5hbWUiOiJhdmF0YXI1IiwiaGlkZSI6dHJ1ZX0seyJuYW1lIjoiYXZhdGFyNCIsImhpZGUiOnRydWV9LHsibmFtZSI6ImF2YXRhcjMiLCJoaWRlIjp0cnVlfSx7Im5hbWUiOiJhdmF0YXIyIiwiaGlkZSI6dHJ1ZX0seyJuYW1lIjoiYXZhdGFyMSIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8yNDE3MTQwNjQ_dj00In0seyJuYW1lIjoiY29udHJpYnV0b3JzIiwidGV4dCI6IkRlbGZpbklibkthZGFmaSJ9LHsibmFtZSI6InN0YXJzIiwidGV4dCI6IjUifV0&s=6756b16cb6d242240616ff64eea9ec6395fffad721caaa9346dffdca0c6abbf7",
@@ -39,7 +39,7 @@
     },
     {
       "name": "Detroit Roleplay",
-      "description": "An open-source SA-MP gamemode built around simple roleplay, designed as a foundation for developing your own roleplay server. Written in Pawn with MySQL configuration and support for hosting on Windows or Linux.",
+      "description": "An open-source SA-MP roleplay gamemode in Pawn, with MySQL configuration and Windows and Linux hosting support.",
       "language": "Pawn",
       "category": "SA-MP Roleplay Gamemode",
       "image": "https://ondemand.bannerbear.com/signedurl/5kBNAm9EpN1VKXb4Yo/image.jpg?modifications=W3sibmFtZSI6InJlcG8iLCJ0ZXh0IjoiRGVsZmluSWJuS2FkYWZpIC8gKkRldHJvaXQtUm9sZXBsYXkqIn0seyJuYW1lIjoiZGVzYyIsInRleHQiOiIgIn0seyJuYW1lIjoiYXZhdGFyNSIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8yNzkxNjc4MTk_dj00In0seyJuYW1lIjoiYXZhdGFyNCIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8xNjMwOTk3NDA_dj00In0seyJuYW1lIjoiYXZhdGFyMyIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8xMTM2NjQ2NTc_dj00In0seyJuYW1lIjoiYXZhdGFyMiIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8yODUwNTgwNzM_dj00In0seyJuYW1lIjoiYXZhdGFyMSIsImltYWdlX3VybCI6Imh0dHBzOi8vYXZhdGFycy5naXRodWJ1c2VyY29udGVudC5jb20vdS8yNDE3MTQwNjQ_dj00In0seyJuYW1lIjoiY29udHJpYnV0b3JzIiwidGV4dCI6IjYgQ29udHJpYnV0b3JzIn0seyJuYW1lIjoic3RhcnMiLCJ0ZXh0IjoiNSJ9XQ&s=2f36d01dc01badabb92f24e5d6688be532f7cd653b7e9b6f3fb79ab674edbc73",
@@ -48,7 +48,7 @@
     },
     {
       "name": "AppWeb",
-      "description": "Command-line tool that converts any website into a dedicated desktop or Android application",
+      "description": "A command-line tool that packages a website as a desktop or Android application.",
       "language": "JavaScript",
       "category": "Command-line Tool",
       "image": "https://ondemand.bannerbear.com/signedurl/OJ07pvDElJgVPmKbdB/image.jpg?modifications=W3sibmFtZSI6InJlcG8iLCJ0ZXh0IjoiRGVsZmluSWJuS2FkYWZpIC8gKkFwcFdlYioifSx7Im5hbWUiOiJkZXNjIiwidGV4dCI6IlRvb2xzIHRvIG1ha2UgYXBwcyBmb3Igd2luZG93cyBvciBhbmRyb2lkIGZyb20gd2Vic2l0ZSJ9LHsibmFtZSI6ImF2YXRhcjUiLCJoaWRlIjp0cnVlfSx7Im5hbWUiOiJhdmF0YXI0IiwiaGlkZSI6dHJ1ZX0seyJuYW1lIjoiYXZhdGFyMyIsImhpZGUiOnRydWV9LHsibmFtZSI6ImF2YXRhcjIiLCJoaWRlIjp0cnVlfSx7Im5hbWUiOiJhdmF0YXIxIiwiaW1hZ2VfdXJsIjoiaHR0cHM6Ly9hdmF0YXJzLmdpdGh1YnVzZXJjb250ZW50LmNvbS91LzI0MTcxNDA2ND92PTQifSx7Im5hbWUiOiJjb250cmlidXRvcnMiLCJ0ZXh0IjoiRGVsZmluSWJuS2FkYWZpIn0seyJuYW1lIjoic3RhcnMiLCJ0ZXh0IjoiMSJ9XQ&s=08fa2ffacc92951b6d4f6c0ba4551f36d45121ed5b5872a009c108e700a317af",
@@ -57,7 +57,7 @@
     },
     {
       "name": "Delfin Discord Bot",
-      "description": "Official Delfin's discord bot with interesting features, including a ai chat bot, and more.",
+      "description": "A Discord bot with chat automation and server utilities.",
       "category": "Discord Bot",
       "language": "JavaScript",
       "status":"In Development",
