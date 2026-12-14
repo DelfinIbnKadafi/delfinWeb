@@ -42,10 +42,10 @@
       "description": "A cozy, interactive learning nook featuring characters from The Quintessential Quintuplets.",
       "language": "Python",
       "category": "Interactive learning platform",
-      "image" "https://i.html2img.com/image-1797239548888-29713.png",
+      "image": "https://i.html2img.com/image-1797239548888-29713.png",
       "status": "In Development",
       "url": "https://github.com/DelfinIbnKadafi/QuintSensei"
-    }.
+    },
     {
       "name": "Detroit Roleplay",
       "description": "An open-source SA-MP roleplay gamemode in Pawn, with MySQL configuration and Windows and Linux hosting support.",
