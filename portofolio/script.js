@@ -50,11 +50,7 @@ async function loadPortfolio() {
     image.loading = "lazy";
     image.decoding = "async";
 
-    const imageArrow = document.createElement("span");
-    imageArrow.className = "image-arrow";
-    imageArrow.textContent = "↗";
-
-    imageLink.append(image, imageArrow);
+    imageLink.append(image);
 
     const details = document.createElement("div");
     details.className = "project-details";
